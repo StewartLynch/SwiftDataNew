@@ -2,7 +2,9 @@
 
 ![AppIcon128](Images/AppIcon128.png) This is the **Completed Source code for Part 2** for the video on covering what is new in SwiftData in OS27.
 
-
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=1lb7vuH5hF8
+" target="_blank"><img src="http://img.youtube.com/vi/1lb7vuH5hF8/0.jpg" 
+alt="SwiftData New Complefed 2" width="480" height="360" border="1" /></a>
 
 If you want to support my work, you can - </br>
 
